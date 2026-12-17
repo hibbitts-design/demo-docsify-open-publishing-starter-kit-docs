@@ -7,7 +7,7 @@
     <img src="https://img.shields.io/badge/chat-on%20discord-7289DA.svg" alt="Docsify Discord Chat" />
 </a>
 
-> A template for a project documentation site in the style of [docsify.js.org](https://docsify.js.org), built on the [Docsify Open Publishing Starter Kit](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit) and published free on GitHub Pages: a cover page with a logo, tagline, key features and buttons, then a home page and groups of pages in the sidebar, with search. Its sample project, *Syllabus Kit*, is a made-up tool that turns a Markdown syllabus into a web page and a PDF – replace it with your own.
+> A template for a project documentation site in the style of [docsify.js.org](https://docsify.js.org), built on the [Docsify Open Publishing Starter Kit](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit) and published free on GitHub Pages: a cover page with a logo, tagline, key features and buttons, then a home page and groups of pages in the sidebar, with search. Its sample pages document a real project, [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/) 0.9 – replace them with your own project's.
 
 **Rather skip GitHub Pages?** The same documentation works with [Docsify-This](https://docsify-this.net), straight from your Markdown files in any public repo – start from its [Project Documentation Site template](https://github.com/hibbitts-design/docsify-this-project-docs).
 
@@ -15,12 +15,12 @@
 
 **What's in it:**
 
-- **Cover page** – the logo, name, tagline, three key features and the Get started and GitHub buttons
+- **Cover page** – the logo, name, tagline, three key features and the Get started and GitHub buttons (the GitHub button goes to the project's own repository)
 - **Overview** – the home page, with a Get started button and About this project
-- **Getting Started** and **Documentation** – Installation, Quick Start, Usage, Configuration and FAQ, each group in its own folder
+- **Getting Started** and **Documentation** – Your First Site, Choosing a Site Kind, Publishing Your Site, Updating a Published Site and FAQ, each group in its own folder
 - **Contributing** and **Changelog** – pages of their own
 
-**Make it yours:** change the name in `docs/index.html` and `docs/home.md`, the logo (`docs/images/logo.png`), tagline, features and buttons in `docs/_coverpage.md`, and the groups and pages in `docs/_sidebar.md`. The cover's title ends with the home page heading's id, such as `:id=syllabus-kit-docs`, so a click on it or on Get started goes down to the home page – change it along with the home page heading.
+**Make it yours:** change the name in `docs/index.html` and `docs/home.md`, the logo (`docs/images/logo.png`), tagline, features and buttons in `docs/_coverpage.md`, and the groups and pages in `docs/_sidebar.md`. The cover's title ends with the home page heading's id, such as `:id=docsify-site-starter-docs`, so a click on it or on Get started goes down to the home page – change it along with the home page heading.
 
 **Good to know:** no cover? Remove the `coverpage` line in `docs/index.html`. Previous/Next links? Uncomment the Pagination Plugin line in `docs/index.html`.
 
