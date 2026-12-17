@@ -22,7 +22,7 @@
 
 **Make it yours:** change the name in `docs/index.html` and `docs/home.md`, the logo (`docs/images/logo.png`), tagline, features and buttons in `docs/_coverpage.md`, and the groups and pages in `docs/_sidebar.md`. The cover's title ends with the home page heading's id, such as `:id=docsify-site-starter-docs`, so a click on it or on Get started goes down to the home page – change it along with the home page heading.
 
-**Good to know:** no cover? Remove the `coverpage` line in `docs/index.html`. Previous/Next links? Uncomment the Pagination Plugin line in `docs/index.html`.
+**Good to know:** no cover? Remove the `coverpage` line in `docs/index.html`. Previous/Next links? Uncomment the Pagination Plugin line in `docs/index.html`. Card icons? Each is named before its title in `docs/home.md`, such as `fa-rocket` – any free [Font Awesome](https://fontawesome.com/search?ic=free) icon; for one in your theme colour, put an image in its place, such as `<img src="https://api.iconify.design/fa6-solid/rocket.svg?color=%230374b5" alt="" data-no-zoom style="width:22px;height:22px;margin-right:4px;vertical-align:-3px">`.
 
 Docsify sites draw their pages in the browser, with page addresses after a `#`, so search engines like Google, Bing, or DuckDuckGo index little more than the home page.
 
