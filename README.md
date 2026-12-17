@@ -1,17 +1,28 @@
-# Docsify Open Publishing Starter Kit
+# Docsify Open Publishing Starter Kit – Project Documentation
 
 [![Docsify](https://img.shields.io/npm/v/docsify?label=docsify)](https://docsify.js.org/)
-[![MIT license](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/blob/main/LICENSE)
+[![MIT license](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/hibbitts-design/demo-docsify-open-publishing-starter-kit-docs/blob/main/LICENSE)
 
 <a href="https://discord.gg/zT8eS8ZG">
     <img src="https://img.shields.io/badge/chat-on%20discord-7289DA.svg" alt="Docsify Discord Chat" />
 </a>
 
-> This is a starter kit to quickly create Markdown-based open guides, as well as article, tutorial and documentation websites, with the site generator [Docsify](https://docsify.js.org)  (v5 Preview). Its example guide, Open Education Essentials, is the same guide as in [Grav Open Publishing Space](https://github.com/hibbitts-design/grav-skeleton-open-publishing-space). Global navigation elements can be hidden for seamlessly embedding pages into other platforms or shared as standalone pages. Includes an optional "Edit this Page" link.
+> A template for a project documentation site in the style of [docsify.js.org](https://docsify.js.org), built on the [Docsify Open Publishing Starter Kit](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit) and published free on GitHub Pages: a cover page with a logo, tagline, key features and buttons, then a home page and groups of pages in the sidebar, with search. Its sample project, *Syllabus Kit*, is a made-up tool that turns a Markdown syllabus into a web page and a PDF – replace it with your own.
 
-**Rather skip GitHub Pages?** The same kind of site works with [Docsify-This](https://docsify-this.net), straight from your Markdown files in any public repo – start from its [Guide Site template](https://github.com/hibbitts-design/docsify-this-guide-site). Choose this kit when you want your own web address and full control of styling; a site started with Docsify-This moves to it as it is.
+**Rather skip GitHub Pages?** The same documentation works with [Docsify-This](https://docsify-this.net), straight from your Markdown files in any public repo – start from its [Project Documentation Site template](https://github.com/hibbitts-design/docsify-this-project-docs).
 
-**Want your own sections first?** The [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/) lays out a new guide or textbook with your own title, sections and pages, shows it live as you go, and publishes it as this kit to a new GitHub or Codeberg repository right from your browser (or downloads it), with your pages in its `docs/` folder.
+**Want your own pages first?** The [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/) lays out new project documentation with your own name, groups and pages, and an optional cover page with your own buttons, shows it live as you go, and publishes it as this kit to a new GitHub or Codeberg repository right from your browser (or downloads it), with your pages in its `docs/` folder.
+
+**What's in it:**
+
+- **Cover page** – the logo, name, tagline, three key features and the Get started and GitHub buttons
+- **Overview** – the home page, with a Get started button and About this project
+- **Getting Started** and **Documentation** – Installation, Quick Start, Usage, Configuration and FAQ, each group in its own folder
+- **Contributing** and **Changelog** – pages of their own
+
+**Make it yours:** change the name in `docs/index.html` and `docs/home.md`, the logo (`docs/images/logo.png`), tagline, features and buttons in `docs/_coverpage.md`, and the groups and pages in `docs/_sidebar.md`. The cover's title ends with the home page heading's id, such as `:id=syllabus-kit-docs`, so a click on it or on Get started goes down to the home page – change it along with the home page heading.
+
+**Good to know:** no cover? Remove the `coverpage` line in `docs/index.html`. Previous/Next links? Uncomment the Pagination Plugin line in `docs/index.html`.
 
 Docsify sites draw their pages in the browser, with page addresses after a `#`, so search engines like Google, Bing, or DuckDuckGo index little more than the home page.
 
@@ -21,52 +32,6 @@ Docsify sites draw their pages in the browser, with page addresses after a `#`, 
 <a href="screenshots/screenshot-3.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/screenshot-3-dark.webp"><img alt="Reading page with an Open Educational Resource callout, headings and a table of the 5Rs" src="screenshots/screenshot-3.webp" width="49%"></picture></a> <a href="screenshots/screenshot-4.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/screenshot-4-dark.webp"><img alt="Reading page with a table of the six Creative Commons licenses and the license icons" src="screenshots/screenshot-4.webp" width="49%"></picture></a>
 
 _Docsify Open Publishing Starter Kit – the guide home and a section overview (top), and two reading pages (bottom). Explore a demo at [hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit/](https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit/#/)_
-
-📚 The Example Guide
----
-- `docs/home.md` – the guide's home page: its cover, Start Reading button and a card for each section
-- `docs/what-is-open-education/`, `docs/tools-for-open-course-design/` and the other section folders – each with its `README.md` (the section's first page) and its other pages
-- `docs/_sidebar.md` – the reading order, with collapsible section groups (Previous/Next and the ← → keys follow it)
-
-To make it your own:
-
-1. Edit `docs/home.md` with your guide's cover and its section cards, and change or remove its Use this Template button and Project Info links
-2. Replace the section folders with your own, and list their pages in `docs/_sidebar.md` (links start from the `docs` folder)
-3. Set your site's name – see **Setting the Name of your Docsify Site** below
-
-To add a section:
-
-1. Add a folder for it in `docs`, with a `README.md` and its other pages
-2. List them in `docs/_sidebar.md`, under the section's name
-3. Add a card for it to `docs/home.md` – copy one of the cards and change its title, link and text
-
-To show a picture on each section card, as in the [guide with image cards](https://github.com/hibbitts-design/demo-docsify-open-publishing-starter-kit-guide):
-
-1. In `docs/home.md`, change `card-list-rows` to `card-list-sections`
-2. Add a picture line at the top of each card, such as `![](what-is-open-education/kevin-grieve-B8ciJlFvaBQ-unsplash.jpg ":no-zoom")` – each example section folder already has a picture to try
-
-A few tips:
-
-- Pictures go in the same folder as the page that shows them, and an italic line right below a picture works as its caption
-- Learning Objectives and other boxes are callouts, such as `> [!TIP]` – there's also `[!NOTE]`, `[!IMPORTANT]`, `[!WARNING]` and `[!CAUTION]`
-- The home page hides the sidebar with the `<style>` line at its end – copy that line to any other page that isn't part of the reading order
-- Returning readers see a **Continue reading** link on the home page, right above the section cards, to the last page they read – remove the Keep My Place line in `docs/index.html` to turn it off
-- On phones, Previous/Next stay in a bar at the bottom of the screen – remove `class="sticky-pagination"` from the `<html>` tag in `docs/index.html` to turn it off
-
-> [!NOTE]
-> For a site with more than one guide, see the [multiple guides example](https://github.com/hibbitts-design/demo-docsify-open-publishing-starter-kit-multiple-guides), with a Guides page and a Sample Guide.
-
-🗂 Variations
----
-Each variation is built on this kit and is a template of its own – open its demo to see it, or start your own site from its template, as in the Quickstart below:
-
-- **Dark** – a dark theme · [Demo](https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit-dark/) · [Template](https://github.com/hibbitts-design/demo-docsify-open-publishing-starter-kit-dark)
-- **Dark Mode Auto** – light or dark, following the reader's system setting · [Demo](https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit-dark-mode-auto/) · [Template](https://github.com/hibbitts-design/demo-docsify-open-publishing-starter-kit-dark-mode-auto)
-- **Coverpage** – a full-screen cover before the guide · [Demo](https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit-coverpage/) · [Template](https://github.com/hibbitts-design/demo-docsify-open-publishing-starter-kit-coverpage)
-- **Guide with image cards** – a picture on each section card · [Demo](https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit-guide/) · [Template](https://github.com/hibbitts-design/demo-docsify-open-publishing-starter-kit-guide)
-- **Multiple guides** – a Guides page with a card for each guide · [Demo](https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit-multiple-guides/) · [Template](https://github.com/hibbitts-design/demo-docsify-open-publishing-starter-kit-multiple-guides)
-- **Blog** – a blog, with a card for each post · [Demo](https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit-blog/) · [Template](https://github.com/hibbitts-design/demo-docsify-open-publishing-starter-kit-blog)
-- **Multilanguage** – the site in English and French · [Demo](https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit-multilanguage/) · [Template](https://github.com/hibbitts-design/demo-docsify-open-publishing-starter-kit-multilanguage)
 
 🚀 GitHub Pages Quickstart
 ---

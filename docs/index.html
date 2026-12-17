@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="sticky-pagination">
+<html lang="en">
 
 <head>
   <meta charset="UTF-8">
@@ -166,8 +166,9 @@
     window.$docsify = {
       // GENERAL SETTINGS
       // -----------------------------------------------------------------
-      name: 'Open Education Essentials',
+      name: 'Syllabus Kit Docs',
       homepage: 'home.md',
+      coverpage: '_coverpage.md', // the cover page before the home page
       loadSidebar: !(getURLParameterByName(['standalone', 'embedded']) || standalone || false),
       loadNavbar: !(getURLParameterByName(['standalone', 'embedded']) && !(getURLParameterByName('navbar')) || standalone && !navbar || false),
       mergeNavbar: false,
@@ -501,9 +502,9 @@
   <!-- Footer Plugin -->
   <script src="assets/js/docsify-footer.min.js"></script>
 
-  <!-- Pagination Plugin -->
+  <!-- Pagination Plugin: Previous/Next links (uncomment the line below to turn it on) -->
   <!-- https://cdn.jsdelivr.net/npm/docsify-pagination@2.10.1/dist/docsify-pagination.min.js -->
-  <script src="assets/js/docsify-pagination.min.js"></script>
+  <!-- <script src="assets/js/docsify-pagination.min.js"></script> -->
 
   <!-- Hide the page while Previous/Next loads (no flash of the new page before it scrolls to the top) -->
   <script>
