@@ -9,7 +9,7 @@
 
 > A template for documenting a software project, open-source tool, initiative or any other project, in the style of [docsify.js.org](https://docsify.js.org), built on the [Docsify Open Publishing Starter Kit](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit) and published free on GitHub Pages: a cover page with a logo, tagline, key features and buttons, then a home page and groups of pages in the sidebar, with search. Its sample pages document a real project, [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/) 0.9 – replace them with your own project's.
 
-**Rather skip GitHub Pages?** The same documentation works with [Docsify-This](https://docsify-this.net), straight from your Markdown files in any public repo – start from its [Project Documentation Site template](https://github.com/hibbitts-design/docsify-this-project-docs).
+**Rather skip GitHub Pages?** The same documentation works with [Docsify-This](https://docsify-this.net), straight from your Markdown files in any public repo – start from its [Project Documentation Site template](https://github.com/hibbitts-design/docsify-this-project-docs-site).
 
 **Want your own pages first?** The [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/) lays out new project documentation with your own name, groups and pages, and an optional cover page with your own buttons, shows it live as you go, and publishes it as this kit to a new GitHub or Codeberg repository right from your browser (or downloads it), with your pages in its `docs/` folder.
 
