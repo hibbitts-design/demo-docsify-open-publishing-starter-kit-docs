@@ -11,3 +11,6 @@
   - [FAQ](reference/faq.md)
 - [Contributing](contributing.md)
 - [Changelog](changelog.md)
+- Project Info
+  - [GitHub Repository](https://github.com/hibbitts-design/demo-docsify-open-publishing-starter-kit-docs/)
+  - [ReadMe](https://github.com/hibbitts-design/demo-docsify-open-publishing-starter-kit-docs/blob/main/README.md)
