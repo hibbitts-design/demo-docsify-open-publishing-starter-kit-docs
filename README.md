@@ -17,7 +17,7 @@
 
 - **Cover page** – the logo, name, tagline, three key features and the Get started and GitHub buttons (the GitHub button goes to the project's own repository)
 - **Overview** – the home page, with a card for each part of the documentation and About this project
-- **Getting Started**, **Guides** and **Reference** – Your First Site, Choosing a Site Kind, Publishing Your Site, Updating a Published Site, Troubleshooting, Site Options and FAQ, each group in its own folder
+- **Getting Started**, **Guides** and **Reference** – Your First Site, Choosing a Site Kind, How It Works, Publishing Your Site, Updating a Published Site, Troubleshooting, Site Options and FAQ, each group in its own folder
 - **Contributing** and **Changelog** – pages of their own
 
 **Make it yours:** change the name in `docs/index.html` and `docs/home.md`, the logo (`docs/images/logo.png`), tagline, features and buttons in `docs/_coverpage.md`, and the groups and pages in `docs/_sidebar.md`. The cover's title ends with the home page heading's id, such as `:id=docsify-site-starter-docs`, so a click on it or on Get started goes down to the home page – change it along with the home page heading.
