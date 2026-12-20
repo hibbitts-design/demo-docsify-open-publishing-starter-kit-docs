@@ -367,7 +367,7 @@
             }
             var editHtml = lines.map(function (line) {
               return line.replace(/\[([^\]]+)\](?!\()/, function (match, linkText) {
-                return '[:page_facing_up:' + linkText + '](' + url + ' ":class=edit-link")';
+                return '[:memo:' + linkText + '](' + url + ' ":class=edit-link")';
               });
             }).join('\n\n') + '\n'
             // A folder for the repository link, in place of the memo
